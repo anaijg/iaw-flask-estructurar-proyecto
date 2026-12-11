@@ -1,7 +1,7 @@
 from flask import Flask
 from flask_bootstrap import Bootstrap5
 # tenemos que importar también las configuraciones
-from config import Config
+from app.config import Config
 
 # creamos las instancias de Flask y de Bootstrap
 app = Flask(__name__)
