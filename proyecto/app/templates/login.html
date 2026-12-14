@@ -3,4 +3,12 @@
 {% block content%}
 <!--aquí va el formulario de login-->
 <h1>Formulario de login</h1>
+<form method="POST">
+    {{ form.hidden_tag() }} <!--esto comprueba la SECRET_KEY cuando se envía-->
+    <!-- queremos mostrar el Stringfield username con su etiqueta-->
+    <p>{{form.username.label}} {{form.username(size=32) }}</p>
+    <p>{{ form.password.label }} {{ form.password(size=32) }}</p>
+    <p> {{ form.remember_me() }} {{ form.remember_me.label }}</p>
+     <p>{{ form.submit() }}</p>
+</form>
 {% endblock %}
